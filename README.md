@@ -1,12 +1,5 @@
 # Taskly — Milestone 3
 
-A responsive task-list app built from the supplied FSD-02 starter files.
-
-## Run it
-1. Extract the ZIP.
-2. Open `index.html` in Chrome, Edge, or Firefox.
-3. Add a task. Refresh the page; the task should still be there.
-
 No installation or build step is required.
 
 ## Required checklist
